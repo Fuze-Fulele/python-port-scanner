@@ -1,5 +1,5 @@
 # Python Multi-threaded Port Scanner
-
+![Port Scanner results](port scanner.png)
 ## Project Overview
 
 A Python-based TCP port scanner designed to identify open ports on a target IPv4 address.
